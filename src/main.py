@@ -1,0 +1,1 @@
+print("skriv 1 för priset på bitcoin och 2 för priset på ethereum")
