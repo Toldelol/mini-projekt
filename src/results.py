@@ -1,4 +1,4 @@
-from utils.logger import CustomLogger; log = CustomLogger('myapp'); log.info('Starting...')  
+from utils.logging import CustomLogger; log = CustomLogger('myapp'); log.info('Starting...')  
 
 def format_price(price):  
     return f"{price:,.2f}".replace(",", " ")  

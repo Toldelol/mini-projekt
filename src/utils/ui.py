@@ -1,5 +1,5 @@
 import os  
-from utils.logger import CustomLogger; log = CustomLogger('myapp'); log.info('Starting...')
+from utils.logging import CustomLogger; log = CustomLogger('myapp'); log.info('Starting...')
 
 def clear_screen():  
     os.system('cls' if os.name == 'nt' else 'clear')  
