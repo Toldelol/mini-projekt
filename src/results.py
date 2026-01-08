@@ -1,7 +1,4 @@
-import logging  
-
-# Konfigurera en enkel logger  
-logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")  
+from utils.logger import CustomLogger; log = CustomLogger('myapp'); log.info('Starting...')  
 
 def format_price(price):  
     return f"{price:,.2f}".replace(",", " ")  

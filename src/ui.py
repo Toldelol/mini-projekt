@@ -1,5 +1,5 @@
 import os  
-from utils import logging  
+from utils.logger import CustomLogger; log = CustomLogger('myapp'); log.info('Starting...')
 
 def clear_screen():  
     os.system('cls' if os.name == 'nt' else 'clear')  
@@ -15,7 +15,7 @@ def get_user_input():
         if user_input:  
             return user_input.split(',')  
         print("Ogiltig input – försök igen.")  
-        logging.info("Ogiltig input från användare")  
+        log.info("Ogiltig input från användare")  
 
 def show_prices(prices):  
     clear_screen()  
